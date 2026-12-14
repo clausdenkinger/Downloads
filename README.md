@@ -7,7 +7,8 @@ Dieses Repository enthält ausschließlich gebaute Windows-Installer und zugehö
 | Projekt | Version | Datei | Quellcode |
 | --- | --- | --- | --- |
 | Husky | 0.5.1 | `Husky-Setup-0.5.1.exe` | https://github.com/clausdenkinger/Husky |
-| Advanced Sidebar | 0.3.8 | `Advanced-Sidebar-Setup-0.3.8.exe` | https://github.com/clausdenkinger/AdvancedSidebar |
+| Advanced Sidebar Standard | 0.3.10 | [Advanced-Sidebar-Setup-0.3.10.exe](https://raw.githubusercontent.com/clausdenkinger/Downloads/main/Advanced-Sidebar-Setup-0.3.10.exe) | https://github.com/clausdenkinger/AdvancedSidebar |
+| Advanced Sidebar WAF | 0.3.10 | [Advanced-Sidebar-WAF-Setup-0.3.10.exe](https://raw.githubusercontent.com/clausdenkinger/Downloads/main/Advanced-Sidebar-WAF-Setup-0.3.10.exe) | https://github.com/clausdenkinger/AdvancedSidebar |
 
 ## Tile-Store-Testpakete
 
